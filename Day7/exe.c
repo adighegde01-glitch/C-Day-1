@@ -1,0 +1,1 @@
+//find sum of array elements using pointers;

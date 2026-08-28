@@ -1,0 +1,7 @@
+Error: Invalid menu choice 1000
+Error: Withdrawal failed. Requested 2000.00, Balance 1000.00
+Error: Invalid deposit amount -100.00
+Error: Invalid menu choice 7
+Error: Invalid Password!
+Error: File Not Found!
+Error: Memory Allocation Failed!
